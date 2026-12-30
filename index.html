@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zeste, restaurant</title>
+<meta name="description" content="Restaurant de saison : feu vif, produits du marché et citron pressé. Découvrez la carte et réservez votre table.">
+<meta name="theme-color" content="#1d0b0d">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231d0b0d'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23f7ea48'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&family=Outfit:wght@300..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="fleche" viewBox="0 0 14 14"><path d="M7.6 1.2 13.4 7l-5.8 5.8-1.5-1.5L9.3 8.1H.6V5.9h8.7L6.1 2.7z" fill="currentColor"/></symbol>
+  <symbol id="chevron" viewBox="0 0 14 14"><path d="m7 3.2 6 6-1.6 1.6L7 6.4l-4.4 4.4L1 9.2z" fill="currentColor"/></symbol>
+  <symbol id="rondelle" viewBox="0 0 100 100">
+    <circle cx="50" cy="50" r="49" fill="currentColor"/>
+    <circle cx="50" cy="50" r="42" fill="var(--trait)"/>
+    <g fill="currentColor">
+      <path id="q" d="M50 46 38 17a34 34 0 0 1 24 0z"/>
+      <use href="#q" transform="rotate(45 50 50)"/><use href="#q" transform="rotate(90 50 50)"/><use href="#q" transform="rotate(135 50 50)"/>
+      <use href="#q" transform="rotate(180 50 50)"/><use href="#q" transform="rotate(225 50 50)"/><use href="#q" transform="rotate(270 50 50)"/><use href="#q" transform="rotate(315 50 50)"/>
+    </g>
+  </symbol>
+</svg>
+
+<a class="evitement" href="#contenu">Aller au contenu</a>
+
+<header class="nav" id="nav">
+  <nav class="nav-liens" aria-label="Navigation principale">
+    <span class="nav-cadre" aria-hidden="true"></span>
+    <a href="#accueil" class="actif">Accueil</a>
+    <a href="#signatures">Assiettes</a>
+    <a href="#carte">Carte</a>
+    <a href="#galerie">Cuisine</a>
+    <a href="#infos">Contact</a>
+  </nav>
+  <a class="marque" href="#accueil" data-nom>Zeste</a>
+  <div class="nav-droite">
+    <a class="lien-instagram" data-instagram href="#">Suivez-nous sur Instagram</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu-mobile" aria-label="Ouvrir le menu"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu-mobile" id="menu-mobile" inert>
+  <a href="#accueil">Accueil</a>
+  <a href="#signatures">Assiettes</a>
+  <a href="#carte">Carte</a>
+  <a href="#galerie">Cuisine</a>
+  <a href="#infos">Contact</a>
+  <a href="#reserver">Réserver</a>
+</div>
+
+<main id="contenu">
+
+  <!-- 1. La salle s'allume -->
+  <section class="hero" id="accueil">
+    <div class="hero-scene">
+      <div class="hero-photo eteinte"></div>
+      <div class="hero-photo allumee"></div>
+      <svg class="flamme" viewBox="0 0 40 64" aria-hidden="true">
+        <path d="M20 2c3 12 15 20 15 36a15 15 0 0 1-30 0C5 24 17 18 20 2z" fill="#f7ea48"/>
+        <path d="M20 26c2 6 7 10 7 17a7 7 0 0 1-14 0c0-7 5-11 7-17z" fill="#fcf9f0"/>
+      </svg>
+      <div class="hero-texte">
+        <h1 class="enseigne" data-lettres>Zeste</h1>
+        <div class="hero-pied">
+          <p data-phrase>Cuisine de saison, feu vif et citron pressé.</p>
+          <a class="cta" href="#reserver" data-aimant><span>Réserver une table</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="bandeau" aria-hidden="true"><div class="bandeau-piste"></div></div>
+
+  <!-- 2. Le texte s'éclaire mot à mot -->
+  <section class="manifeste">
+    <div class="manifeste-scene">
+      <p class="manifeste-texte">Ici, tout commence par un citron. <img src="https://images.unsplash.com/photo-1587496679742-bad502958fbf?w=400&h=220&fit=crop&q=70" alt=""> On le presse sur le poisson, on le râpe sur les pâtes, on le brûle pour un cocktail. Le reste suit le marché, la saison et l’humeur du feu. <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=400&h=220&fit=crop&q=70" alt=""></p>
+    </div>
+  </section>
+
+  <!-- 3. Assiettes signature -->
+  <section class="signatures clair" id="signatures">
+    <div class="large">
+      <div class="entete">
+        <h2 data-titre>Les assiettes qu’on nous redemande</h2>
+        <p data-r>Six plats qui restent à la carte quand tout le reste change.</p>
+      </div>
+      <div class="grille" id="grille"></div>
+    </div>
+  </section>
+
+  <!-- 4. Les assiettes qui roulent -->
+  <section class="roule" id="roule" aria-label="Les assiettes du midi">
+    <div class="roule-scene">
+      <div class="roule-textes"></div>
+      <div class="roule-assiettes" aria-hidden="true"></div>
+      <div class="roule-jauge" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- 5. La carte -->
+  <section class="carte" id="carte">
+    <div class="large carte-grille">
+      <div class="carte-tete">
+        <h2 data-titre>La carte</h2>
+        <div class="onglets" role="tablist" aria-label="Rubriques de la carte"></div>
+        <p class="petit" data-r>Prix nets, service compris. Allergènes : demandez-nous.</p>
+      </div>
+      <div class="plats" id="plats" role="tabpanel" tabindex="0"></div>
+    </div>
+    <div class="apercu" aria-hidden="true"><div class="apercu-pile"></div></div>
+  </section>
+
+  <!-- 6. Travelling horizontal -->
+  <section class="galerie clair" id="galerie" aria-label="La cuisine en images">
+    <div class="galerie-scene"><div class="galerie-piste"></div></div>
+  </section>
+
+  <!-- 7. Réservation : chiffres clés, calendrier, curseur de démonstration -->
+  <section class="reserver" id="reserver">
+    <div class="large">
+      <h2 data-titre>Réserver une table</h2>
+      <form id="formulaire">
+        <div class="agenda" id="agenda">
+
+          <div class="chiffres">
+            <div class="chiffre" data-r>
+              <div class="gros" id="gros-couverts" aria-hidden="true"></div>
+              <div class="legende"><span id="legende-couverts">personnes</span>
+                <span class="compteur">
+                  <button type="button" data-pas="-1" aria-label="Une personne de moins">−</button>
+                  <button type="button" data-pas="1" aria-label="Une personne de plus">+</button>
+                </span>
+              </div>
+              <input id="couverts" name="couverts" type="hidden" value="2">
+            </div>
+            <div class="chiffre" data-r>
+              <div class="gros" id="gros-jour" aria-hidden="true"></div>
+              <div class="legende" id="legende-jour">Choisissez un jour</div>
+              <input id="date" name="date" type="hidden">
+            </div>
+            <div class="chiffre" data-r>
+              <div class="gros" id="gros-heure" aria-hidden="true"></div>
+              <div class="legende" id="legende-heure">Choisissez une heure</div>
+            </div>
+          </div>
+          <p class="invisible" id="resume" role="status"></p>
+
+          <div class="agenda-corps">
+            <div class="calendrier" id="calendrier" role="group" aria-labelledby="mois">
+              <div class="mois-tete">
+                <h3 id="mois" aria-live="polite"></h3>
+                <div class="mois-fleches">
+                  <button type="button" id="mois-avant" aria-label="Mois précédent"><svg aria-hidden="true"><use href="#fleche"/></svg></button>
+                  <button type="button" id="mois-apres" aria-label="Mois suivant"><svg aria-hidden="true"><use href="#fleche"/></svg></button>
+                </div>
+              </div>
+              <div class="semaine" aria-hidden="true"><span>lun.</span><span>mar.</span><span>mer.</span><span>jeu.</span><span>ven.</span><span>sam.</span><span>dim.</span></div>
+              <div class="jours" id="jours"></div>
+              <p class="note" id="note-jour" role="status"></p>
+            </div>
+
+            <div class="cote">
+              <fieldset class="champ" id="creneaux"><legend class="invisible">À quelle heure ?</legend></fieldset>
+              <div class="deux">
+                <div class="champ">
+                  <label for="nom">Votre nom</label>
+                  <input id="nom" name="nom" autocomplete="name" required>
+                </div>
+                <div class="champ">
+                  <label for="tel">Votre téléphone</label>
+                  <input id="tel" name="tel" type="tel" autocomplete="tel" required>
+                </div>
+              </div>
+              <button class="cta" type="submit" data-aimant><span>Envoyer la demande</span></button>
+              <p class="note" id="note-envoi" role="status">Votre messagerie s’ouvrira avec la demande déjà rédigée. Nous confirmons par téléphone.</p>
+            </div>
+          </div>
+
+          <div class="demo" id="demo" aria-hidden="true"><div class="demo-y"><i class="demo-onde"></i>
+            <svg viewBox="0 0 28 36"><path d="M2 2v26l6.6-6 4.6 11 5.2-2.2-4.6-10.8H23z" fill="#fcf9f0" stroke="#1d0b0d" stroke-width="2" stroke-linejoin="miter"/></svg>
+          </div></div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- 8. Infos et enseigne -->
+<footer class="pied" id="infos">
+  <div class="large pied-grille">
+    <div>
+      <h2 data-titre>Nous trouver</h2>
+      <p class="adresse" data-adresse data-r></p>
+      <p data-r><a class="souligne" data-plan href="#">Ouvrir le plan</a></p>
+      <p data-r><a class="souligne" data-tel href="#"></a><br><a class="souligne" data-email href="#"></a></p>
+      <p data-r><a class="souligne" data-instagram href="#">Instagram</a></p>
+    </div>
+    <div>
+      <h2 data-titre>Horaires</h2>
+      <table class="horaires" id="horaires"><thead><tr><th scope="col">Jour</th><th scope="col">Midi</th><th scope="col">Soir</th></tr></thead><tbody></tbody></table>
+    </div>
+  </div>
+  <div class="pied-enseigne" aria-hidden="true"><div class="enseigne" data-lettres>Zeste</div></div>
+  <div class="large mentions"><span>© <span data-annee>2026</span> <span data-nom>Zeste</span></span><span>Photos provisoires : Unsplash</span></div>
+  <p class="large signature" id="signature">Site cr&eacute;&eacute; par <span class="paraphe"><b>Hakim ZENASNI</b><svg viewBox="0 0 300 30" aria-hidden="true"><path pathLength="1" d="M4 20C70 8 150 5 294 10C220 12 170 16 122 25C172 19 216 17 256 19"/></svg></span></p>
+</footer>
+
+<a class="haut" href="#accueil" aria-label="Revenir en haut"><svg width="16" height="16"><use href="#chevron"/></svg></a>
+
+<script src="infos.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
